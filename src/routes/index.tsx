@@ -97,7 +97,7 @@ function Hero() {
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-[color:var(--cream)]/85">
             J&amp;M Masonry is the concrete and excavation shop of Howard Curran — pouring
-            foundations, driveways and slabs and running site work across New England since 1978.
+            foundations, driveways and slabs and running site work across New England since 1979.
             Own equipment. Honest quotes. Work you can build a house on — literally.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
