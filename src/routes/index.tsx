@@ -1,12 +1,16 @@
 import { createFileRoute } from "@tanstack/react-router";
-import heroImg from "@/assets/hero-concrete.jpg";
-import foundationImg from "@/assets/work-foundation.jpg";
-import drivewayImg from "@/assets/work-driveway.jpg";
-import excavationImg from "@/assets/work-excavation.jpg";
+import heroAsset from "@/assets/hero-foundation.jpg.asset.json";
+import foundationAsset from "@/assets/work-foundation-barn.jpg.asset.json";
+import flatworkAsset from "@/assets/work-flatwork.jpg.asset.json";
+import underpinningAsset from "@/assets/work-underpinning.webp.asset.json";
 import howardImg from "@/assets/howard-portrait.jpg";
 import logoAsset from "@/assets/jm-logo.asset.json";
 
 const logoUrl = logoAsset.url;
+const heroImg = heroAsset.url;
+const foundationImg = foundationAsset.url;
+const flatworkImg = flatworkAsset.url;
+const underpinningImg = underpinningAsset.url;
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -14,8 +18,8 @@ export const Route = createFileRoute("/")({
 
 const services = [
   { title: "Foundations", desc: "Footings, foundation walls and slabs poured square, level and built to the print.", img: foundationImg },
-  { title: "Driveways & Flatwork", desc: "Driveways, walks, aprons and garage slabs — broom, trowel or exposed finishes.", img: drivewayImg },
-  { title: "Excavation & Site Work", desc: "Digging, grading, backfill, trenching and lot prep with our own equipment.", img: excavationImg },
+  { title: "Driveways & Flatwork", desc: "Driveways, walks, aprons and garage slabs — broom, trowel or exposed finishes.", img: flatworkImg },
+  { title: "Underpinning & Site Work", desc: "Shoring, underpinning existing structures and digging out for additions and repairs.", img: underpinningImg },
 ];
 
 const capabilities = [
@@ -38,7 +42,6 @@ function Index() {
       <About />
       <Services />
       <Capabilities />
-      <Gallery />
       <Testimonials />
       <Contact />
       <Footer />
