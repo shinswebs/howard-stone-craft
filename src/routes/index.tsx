@@ -125,7 +125,7 @@ function Hero() {
 
 function TrustBar() {
   const items = [
-            ["1978", "Founded by Howard Curran"],
+            ["1979", "Founded by Howard Curran"],
             ["45+", "Years pouring & digging"],
     ["Fully", "Licensed & insured"],
             ["Own", "Trucks & equipment"],
@@ -167,7 +167,7 @@ function About() {
           <div className="mt-8 space-y-5 text-lg leading-relaxed text-muted-foreground">
             <p>
               I started laying block and pouring concrete when I was sixteen. I opened J&amp;M
-              in 1978 because I wanted to run a shop that treated every foundation and every
+              in 1979 because I wanted to run a shop that treated every foundation and every
               driveway like it was going in at my own house.
             </p>
             <p>
