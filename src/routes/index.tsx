@@ -66,7 +66,7 @@ function Header() {
           <a href="#contact" className="hover:text-[color:var(--brass)]">Contact</a>
         </nav>
         <a
-          href="tel:+15555555555"
+          href="tel:+15192150359"
           className="hidden rounded-sm border border-[color:var(--brass)]/60 bg-transparent px-4 py-2 text-sm font-medium text-[color:var(--cream)] transition-colors hover:bg-[color:var(--brass)] hover:text-[color:var(--ink)] md:inline-flex"
         >
           Call for an estimate
@@ -339,15 +339,15 @@ function Contact() {
           <dl className="mt-10 space-y-6 text-[color:var(--cream)]/85">
             <div>
               <dt className="text-xs uppercase tracking-[0.2em] text-[color:var(--brass)]">Phone</dt>
-              <dd className="mt-1 font-[family-name:var(--font-display)] text-2xl">(555) 555‑5555</dd>
+              <dd className="mt-1 font-[family-name:var(--font-display)] text-2xl">(519) 215‑0359</dd>
             </div>
             <div>
               <dt className="text-xs uppercase tracking-[0.2em] text-[color:var(--brass)]">Email</dt>
-              <dd className="mt-1 text-lg">howard@jandmmasonry.com</dd>
+              <dd className="mt-1 text-lg">howard.curran@sympaticoo.ca</dd>
             </div>
             <div>
               <dt className="text-xs uppercase tracking-[0.2em] text-[color:var(--brass)]">Hours</dt>
-              <dd className="mt-1 text-lg">Mon – Sat · 7:00 AM – 6:00 PM</dd>
+              <dd className="mt-1 text-lg">Mon – Sun · 7:00 AM – 9:00 PM</dd>
             </div>
           </dl>
         </div>
