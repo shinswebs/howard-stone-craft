@@ -56,7 +56,7 @@ function Header() {
             alt="J&M Masonry — Concreting & Excavation"
             width={220}
             height={132}
-            className="h-14 w-auto"
+            className="h-14 w-auto brightness-0 invert"
           />
         </a>
         <nav className="hidden items-center gap-8 text-sm font-medium text-[color:var(--cream)]/85 md:flex">
@@ -399,7 +399,7 @@ function Footer() {
             alt="J&M Masonry"
             width={160}
             height={96}
-            className="h-10 w-auto opacity-90"
+            className="h-10 w-auto brightness-0 invert opacity-90"
           />
           <span>Howard Curran · Concrete & Excavation</span>
         </div>
