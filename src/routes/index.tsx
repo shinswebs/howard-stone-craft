@@ -399,7 +399,7 @@ function Footer() {
             alt="J&M Masonry"
             width={160}
             height={96}
-            className="h-10 w-auto brightness-0 invert opacity-80"
+            className="h-10 w-auto opacity-90"
           />
           <span>Howard Curran · Concrete & Excavation</span>
         </div>
