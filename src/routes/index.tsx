@@ -1,12 +1,16 @@
 import { createFileRoute } from "@tanstack/react-router";
-import heroImg from "@/assets/hero-concrete.jpg";
-import foundationImg from "@/assets/work-foundation.jpg";
-import drivewayImg from "@/assets/work-driveway.jpg";
-import excavationImg from "@/assets/work-excavation.jpg";
+import heroAsset from "@/assets/hero-foundation.jpg.asset.json";
+import foundationAsset from "@/assets/work-foundation-barn.jpg.asset.json";
+import flatworkAsset from "@/assets/work-flatwork.jpg.asset.json";
+import underpinningAsset from "@/assets/work-underpinning.webp.asset.json";
 import howardImg from "@/assets/howard-portrait.jpg";
 import logoAsset from "@/assets/jm-logo.asset.json";
 
 const logoUrl = logoAsset.url;
+const heroImg = heroAsset.url;
+const foundationImg = foundationAsset.url;
+const flatworkImg = flatworkAsset.url;
+const underpinningImg = underpinningAsset.url;
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -14,8 +18,8 @@ export const Route = createFileRoute("/")({
 
 const services = [
   { title: "Foundations", desc: "Footings, foundation walls and slabs poured square, level and built to the print.", img: foundationImg },
-  { title: "Driveways & Flatwork", desc: "Driveways, walks, aprons and garage slabs — broom, trowel or exposed finishes.", img: drivewayImg },
-  { title: "Excavation & Site Work", desc: "Digging, grading, backfill, trenching and lot prep with our own equipment.", img: excavationImg },
+  { title: "Driveways & Flatwork", desc: "Driveways, walks, aprons and garage slabs — broom, trowel or exposed finishes.", img: flatworkImg },
+  { title: "Underpinning & Site Work", desc: "Shoring, underpinning existing structures and digging out for additions and repairs.", img: underpinningImg },
 ];
 
 const capabilities = [
@@ -38,7 +42,6 @@ function Index() {
       <About />
       <Services />
       <Capabilities />
-      <Gallery />
       <Testimonials />
       <Contact />
       <Footer />
@@ -251,32 +254,6 @@ function Capabilities() {
             </li>
           ))}
         </ul>
-      </div>
-    </section>
-  );
-}
-
-function Gallery() {
-  return (
-    <section id="work" className="bg-[color:var(--cream-deep)] py-24 md:py-32">
-      <div className="container-prose">
-        <div className="mb-14 flex items-end justify-between">
-          <div>
-            <span className="eyebrow rule-brass">Recent work</span>
-            <h2 className="mt-4 text-4xl md:text-5xl">A portfolio measured in decades.</h2>
-          </div>
-        </div>
-        <div className="grid gap-6 md:grid-cols-6">
-          <figure className="md:col-span-4 md:row-span-2">
-            <img src={foundationImg} alt="Poured concrete foundation walls" width={1200} height={1500} loading="lazy" className="h-full w-full object-cover" />
-          </figure>
-          <figure className="md:col-span-2">
-            <img src={drivewayImg} alt="Finished concrete driveway" width={1200} height={1500} loading="lazy" className="h-full w-full object-cover" />
-          </figure>
-          <figure className="md:col-span-2">
-            <img src={excavationImg} alt="Excavator digging a foundation" width={1200} height={1500} loading="lazy" className="h-full w-full object-cover" />
-          </figure>
-        </div>
       </div>
     </section>
   );
