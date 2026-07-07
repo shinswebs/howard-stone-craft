@@ -70,7 +70,7 @@
   --card-foreground: oklch(0.20 0.018 55);
   --popover: oklch(0.985 0.010 70);
   --popover-foreground: oklch(0.20 0.018 55);
-  --primary: oklch(0.40 0.06 55);            /* warm terracotta brown */
+  --primary: oklch(0.38 0.004 250);          /* stale dark grey */
   --primary-foreground: oklch(0.97 0.014 70);
   --secondary: oklch(0.93 0.022 70);           /* linen */
   --secondary-foreground: oklch(0.20 0.018 55);
@@ -82,7 +82,7 @@
   --destructive-foreground: oklch(0.97 0.014 70);
   --border: oklch(0.86 0.018 70);
   --input: oklch(0.86 0.018 70);
-  --ring: oklch(0.40 0.06 55);
+  --ring: oklch(0.38 0.004 250);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -100,8 +100,8 @@
   /* Custom heritage tokens */
   --cream: oklch(0.97 0.014 70);
   --cream-deep: oklch(0.93 0.022 70);
-  --brown: oklch(0.40 0.06 55);
-  --brown-deep: oklch(0.26 0.05 55);
+  --brown: oklch(0.38 0.004 250);
+  --brown-deep: oklch(0.24 0.003 250);
   --brass: oklch(0.68 0.11 70);
   --brass-deep: oklch(0.55 0.11 65);
   --ink: oklch(0.20 0.018 55);
