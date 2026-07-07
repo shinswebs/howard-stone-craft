@@ -259,32 +259,6 @@ function Capabilities() {
   );
 }
 
-function Gallery() {
-  return (
-    <section id="work" className="bg-[color:var(--cream-deep)] py-24 md:py-32">
-      <div className="container-prose">
-        <div className="mb-14 flex items-end justify-between">
-          <div>
-            <span className="eyebrow rule-brass">Recent work</span>
-            <h2 className="mt-4 text-4xl md:text-5xl">A portfolio measured in decades.</h2>
-          </div>
-        </div>
-        <div className="grid gap-6 md:grid-cols-6">
-          <figure className="md:col-span-4 md:row-span-2">
-            <img src={foundationImg} alt="Poured concrete foundation walls" width={1200} height={1500} loading="lazy" className="h-full w-full object-cover" />
-          </figure>
-          <figure className="md:col-span-2">
-            <img src={drivewayImg} alt="Finished concrete driveway" width={1200} height={1500} loading="lazy" className="h-full w-full object-cover" />
-          </figure>
-          <figure className="md:col-span-2">
-            <img src={excavationImg} alt="Excavator digging a foundation" width={1200} height={1500} loading="lazy" className="h-full w-full object-cover" />
-          </figure>
-        </div>
-      </div>
-    </section>
-  );
-}
-
 function Testimonials() {
   const quotes = [
     {
