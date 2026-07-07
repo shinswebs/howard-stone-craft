@@ -1,29 +1,32 @@
 import { createFileRoute } from "@tanstack/react-router";
-import heroImg from "@/assets/hero-masonry.jpg";
-import chimneyImg from "@/assets/work-chimney.jpg";
-import walkwayImg from "@/assets/work-walkway.jpg";
-import patioImg from "@/assets/work-patio.jpg";
+import heroImg from "@/assets/hero-concrete.jpg";
+import foundationImg from "@/assets/work-foundation.jpg";
+import drivewayImg from "@/assets/work-driveway.jpg";
+import excavationImg from "@/assets/work-excavation.jpg";
 import howardImg from "@/assets/howard-portrait.jpg";
+import logoAsset from "@/assets/jm-logo.asset.json";
+
+const logoUrl = logoAsset.url;
 
 export const Route = createFileRoute("/")({
   component: Index,
 });
 
 const services = [
-  { title: "Chimneys", desc: "New builds, rebuilds, relining, crown & flashing repair.", img: chimneyImg },
-  { title: "Walkways & Steps", desc: "Bluestone, brick and cobble — laid on a base that lasts.", img: walkwayImg },
-  { title: "Patios & Fire Pits", desc: "Flagstone patios, seating walls and outdoor hearths.", img: patioImg },
+  { title: "Foundations", desc: "Footings, foundation walls and slabs poured square, level and built to the print.", img: foundationImg },
+  { title: "Driveways & Flatwork", desc: "Driveways, walks, aprons and garage slabs — broom, trowel or exposed finishes.", img: drivewayImg },
+  { title: "Excavation & Site Work", desc: "Digging, grading, backfill, trenching and lot prep with our own equipment.", img: excavationImg },
 ];
 
 const capabilities = [
-  "Chimney rebuild & repair",
-  "Fireplaces & hearths",
-  "Stone & brick walkways",
-  "Retaining walls",
-  "Flagstone patios",
-  "Foundation & step repair",
-  "Pointing & tuck-pointing",
-  "Stone veneer & facades",
+  "Poured concrete foundations",
+  "Slabs, garage & basement floors",
+  "Driveways, walks & aprons",
+  "Site excavation & grading",
+  "Foundation trenching & backfill",
+  "Drainage & utility trenching",
+  "Footings & frost walls",
+  "Demo, haul-off & lot prep",
 ];
 
 function Index() {
@@ -47,12 +50,14 @@ function Header() {
   return (
     <header className="absolute inset-x-0 top-0 z-20">
       <div className="container-prose flex items-center justify-between py-6">
-        <a href="#top" className="flex items-center gap-3 text-[color:var(--cream)]">
-          <Monogram />
-          <div className="leading-tight">
-            <div className="font-[family-name:var(--font-display)] text-xl tracking-wide">J&amp;M Masonry</div>
-            <div className="text-[10px] uppercase tracking-[0.25em] text-[color:var(--brass)]">Est. 1978 · Howard Curran</div>
-          </div>
+        <a href="#top" className="flex items-center gap-3">
+          <img
+            src={logoUrl}
+            alt="J&M Masonry — Concreting & Excavation"
+            width={220}
+            height={132}
+            className="h-14 w-auto brightness-0 invert"
+          />
         </a>
         <nav className="hidden items-center gap-8 text-sm font-medium text-[color:var(--cream)]/85 md:flex">
           <a href="#work" className="hover:text-[color:var(--brass)]">Work</a>
@@ -71,20 +76,12 @@ function Header() {
   );
 }
 
-function Monogram() {
-  return (
-    <div className="grid h-11 w-11 place-items-center border border-[color:var(--brass)]/70 font-[family-name:var(--font-display)] text-lg text-[color:var(--brass)]">
-      J<span className="text-[10px]">&amp;</span>M
-    </div>
-  );
-}
-
 function Hero() {
   return (
     <section id="top" className="relative isolate min-h-[92vh] overflow-hidden">
       <img
         src={heroImg}
-        alt="Hands laying a natural stone wall"
+        alt="Fresh concrete pour on a residential foundation"
         width={1920}
         height={1280}
         className="absolute inset-0 h-full w-full object-cover"
@@ -93,15 +90,15 @@ function Hero() {
       <div className="relative z-10 container-prose flex min-h-[92vh] flex-col justify-end pb-20 pt-40">
         <div className="max-w-3xl">
           <span className="eyebrow rule-brass text-[color:var(--brass)]">
-            Massachusetts · Master Mason · 45+ Years
+            Massachusetts · Concrete & Excavation · 45+ Years
           </span>
           <h1 className="mt-6 font-[family-name:var(--font-display)] text-5xl leading-[1.05] text-[color:var(--cream)] md:text-7xl">
-            Stone laid the right way — <em className="text-[color:var(--brass)] not-italic">built to outlast us all.</em>
+            Concrete poured right — <em className="text-[color:var(--brass)] not-italic">ground up the honest way.</em>
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-[color:var(--cream)]/85">
-            J&amp;M Masonry is the workshop of Howard Curran — a lifelong master mason
-            building chimneys, walls, walkways and hearths across New England since 1978.
-            Traditional methods. Honest quotes. Work that holds for a hundred winters.
+            J&amp;M Masonry is the concrete and excavation shop of Howard Curran — pouring
+            foundations, driveways and slabs and running site work across New England since 1978.
+            Own equipment. Honest quotes. Work you can build a house on — literally.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
             <a
@@ -125,10 +122,10 @@ function Hero() {
 
 function TrustBar() {
   const items = [
-    ["1978", "Founded by Howard Curran"],
-    ["45+", "Years working with stone"],
+            ["1978", "Founded by Howard Curran"],
+            ["45+", "Years pouring & digging"],
     ["Fully", "Licensed & insured"],
-    ["Lifetime", "Workmanship warranty"],
+            ["Own", "Trucks & equipment"],
   ];
   return (
     <section className="border-b border-border bg-[color:var(--cream-deep)]">
@@ -166,22 +163,22 @@ function About() {
           </h2>
           <div className="mt-8 space-y-5 text-lg leading-relaxed text-muted-foreground">
             <p>
-              I've been laying stone since I was sixteen years old. I started J&amp;M in 1978
-              because I wanted to run a shop that treated every chimney and every walkway
-              like it was going up on my own house.
+              I started laying block and pouring concrete when I was sixteen. I opened J&amp;M
+              in 1978 because I wanted to run a shop that treated every foundation and every
+              driveway like it was going in at my own house.
             </p>
             <p>
-              We don't cut corners on the base. We don't rush the mortar. We show up when
-              we said we would, and we clean up before we leave. My son Matt learned the
-              trade on my crew before starting his own concrete business — the standards
-              here haven't changed since day one.
+              We don't cut corners on the base. We don't rush the pour. We show up when we
+              said we would, and we leave the site cleaner than we found it. My son Matt
+              learned the trade on my crew before opening his own concrete company — the
+              standards here haven't changed since day one.
             </p>
           </div>
           <div className="mt-10 flex items-center gap-4">
             <div className="h-px w-16 bg-[color:var(--brass)]" />
             <div>
               <div className="font-[family-name:var(--font-display)] text-lg">Howard Curran</div>
-              <div className="text-xs uppercase tracking-[0.2em] text-muted-foreground">Owner &amp; Master Mason</div>
+              <div className="text-xs uppercase tracking-[0.2em] text-muted-foreground">Owner · Concrete & Excavation</div>
             </div>
           </div>
         </div>
@@ -198,7 +195,7 @@ function Services() {
           <div className="max-w-xl">
             <span className="eyebrow rule-brass text-[color:var(--brass)]">What we build</span>
             <h2 className="mt-4 text-4xl text-[color:var(--cream)] md:text-5xl">
-              Traditional masonry, done the honest way.
+              Concrete and excavation, done the honest way.
             </h2>
           </div>
           <p className="max-w-sm text-[color:var(--cream)]/75">
@@ -238,10 +235,10 @@ function Capabilities() {
       <div className="container-prose grid gap-16 md:grid-cols-[4fr_6fr]">
         <div>
           <span className="eyebrow rule-brass">Full capabilities</span>
-          <h2 className="mt-5 text-4xl md:text-5xl">Everything a house of stone needs.</h2>
+          <h2 className="mt-5 text-4xl md:text-5xl">From first cut to final finish.</h2>
           <p className="mt-6 text-muted-foreground">
-            From a leaning chimney to a full front-yard retaining wall, we handle new
-            construction, restoration and repair with the same standard.
+            From breaking ground on a new foundation to a straight, level driveway pour, we
+            handle site work, formwork and finish concrete with the same standard.
           </p>
         </div>
         <ul className="grid grid-cols-1 gap-x-8 gap-y-4 sm:grid-cols-2">
@@ -271,13 +268,13 @@ function Gallery() {
         </div>
         <div className="grid gap-6 md:grid-cols-6">
           <figure className="md:col-span-4 md:row-span-2">
-            <img src={chimneyImg} alt="Stone chimney" width={1200} height={1400} loading="lazy" className="h-full w-full object-cover" />
+            <img src={foundationImg} alt="Poured concrete foundation walls" width={1200} height={1500} loading="lazy" className="h-full w-full object-cover" />
           </figure>
           <figure className="md:col-span-2">
-            <img src={walkwayImg} alt="Brick walkway" width={1200} height={900} loading="lazy" className="h-full w-full object-cover" />
+            <img src={drivewayImg} alt="Finished concrete driveway" width={1200} height={1500} loading="lazy" className="h-full w-full object-cover" />
           </figure>
           <figure className="md:col-span-2">
-            <img src={patioImg} alt="Flagstone patio" width={1200} height={900} loading="lazy" className="h-full w-full object-cover" />
+            <img src={excavationImg} alt="Excavator digging a foundation" width={1200} height={1500} loading="lazy" className="h-full w-full object-cover" />
           </figure>
         </div>
       </div>
@@ -288,12 +285,12 @@ function Gallery() {
 function Testimonials() {
   const quotes = [
     {
-      q: "Howard rebuilt a chimney my grandfather laid in 1952. He matched the original stone so well I had to look twice. This is a dying craft in the right hands.",
+      q: "Howard's crew dug and poured our foundation in a week and it came out perfectly square. Neighbors have been asking who did it ever since.",
       n: "R. Donnelly",
       p: "Concord, MA",
     },
     {
-      q: "Fair price, showed up on the day he said, cleaned every scrap of mortar off the driveway. The walkway looks like it grew there.",
+      q: "Fair price, showed up on the day he said, left the site cleaner than he found it. The new driveway hasn't cracked in eight winters.",
       n: "S. Whitcomb",
       p: "Lexington, MA",
     },
@@ -333,7 +330,7 @@ function Contact() {
         <div>
           <span className="eyebrow rule-brass text-[color:var(--brass)]">Get a free estimate</span>
           <h2 className="mt-5 text-4xl text-[color:var(--cream)] md:text-5xl">
-            Tell Howard what you're thinking about building.
+            Tell Howard what you're thinking about pouring.
           </h2>
           <p className="mt-6 max-w-md text-[color:var(--cream)]/75">
             Estimates are free, in person, and unhurried. We serve Middlesex and Worcester
@@ -397,8 +394,14 @@ function Footer() {
     <footer className="bg-[color:var(--ink)] py-10 text-[color:var(--cream)]/70">
       <div className="container-prose flex flex-col items-center justify-between gap-4 text-sm md:flex-row">
         <div className="flex items-center gap-3">
-          <Monogram />
-          <span>J&amp;M Masonry · Howard Curran, Master Mason</span>
+          <img
+            src={logoUrl}
+            alt="J&M Masonry"
+            width={160}
+            height={96}
+            className="h-10 w-auto brightness-0 invert opacity-80"
+          />
+          <span>Howard Curran · Concrete & Excavation</span>
         </div>
         <div className="text-xs uppercase tracking-[0.2em]">© {new Date().getFullYear()} · Licensed &amp; Insured in MA</div>
       </div>
