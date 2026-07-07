@@ -89,7 +89,7 @@ function Hero() {
         height={1280}
         className="absolute inset-0 h-full w-full object-cover"
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-[color:var(--forest-deep)]/85 via-[color:var(--forest-deep)]/55 to-[color:var(--forest-deep)]/90" />
+      <div className="absolute inset-0 bg-gradient-to-b from-[color:var(--brown-deep)]/85 via-[color:var(--brown-deep)]/55 to-[color:var(--brown-deep)]/90" />
       <div className="relative z-10 container-prose flex min-h-[92vh] flex-col justify-end pb-20 pt-40">
         <div className="max-w-3xl">
           <span className="eyebrow rule-brass text-[color:var(--brass)]">
@@ -135,7 +135,7 @@ function TrustBar() {
       <div className="container-prose grid grid-cols-2 gap-8 py-10 md:grid-cols-4">
         {items.map(([big, small]) => (
           <div key={small} className="flex flex-col items-start">
-            <div className="font-[family-name:var(--font-display)] text-3xl text-[color:var(--forest-deep)]">{big}</div>
+            <div className="font-[family-name:var(--font-display)] text-3xl text-[color:var(--brown-deep)]">{big}</div>
             <div className="mt-1 text-xs uppercase tracking-[0.18em] text-muted-foreground">{small}</div>
           </div>
         ))}
@@ -192,7 +192,7 @@ function About() {
 
 function Services() {
   return (
-    <section id="services" className="bg-[color:var(--forest-deep)] py-24 text-[color:var(--cream)] md:py-32">
+    <section id="services" className="bg-[color:var(--brown-deep)] py-24 text-[color:var(--cream)] md:py-32">
       <div className="container-prose">
         <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-xl">
@@ -218,7 +218,7 @@ function Services() {
                   loading="lazy"
                   className="aspect-[4/5] h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[color:var(--forest-deep)]/70 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[color:var(--brown-deep)]/70 to-transparent" />
               </div>
               <h3 className="mt-6 font-[family-name:var(--font-display)] text-2xl text-[color:var(--cream)]">
                 {s.title}
@@ -328,7 +328,7 @@ function Testimonials() {
 
 function Contact() {
   return (
-    <section id="contact" className="bg-[color:var(--forest-deep)] py-24 text-[color:var(--cream)] md:py-32">
+    <section id="contact" className="bg-[color:var(--brown-deep)] py-24 text-[color:var(--cream)] md:py-32">
       <div className="container-prose grid gap-16 md:grid-cols-2 md:items-start">
         <div>
           <span className="eyebrow rule-brass text-[color:var(--brass)]">Get a free estimate</span>
@@ -355,7 +355,7 @@ function Contact() {
           </dl>
         </div>
         <form
-          className="space-y-5 border border-[color:var(--brass)]/30 bg-[color:var(--forest)]/40 p-8 backdrop-blur"
+          className="space-y-5 border border-[color:var(--brass)]/30 bg-[color:var(--brown)]/40 p-8 backdrop-blur"
           onSubmit={(e) => e.preventDefault()}
         >
           {[
