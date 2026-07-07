@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "asset_id": "50b93afd-f3b0-49a5-874d-d7a1d2bc6a89",
+  "asset_id": "730e58e6-c062-4e5e-9792-f0abfbeea62e",
   "project_id": "c8d20694-a9a0-464f-862e-5a4f06f3f2bc",
-  "url": "/__l5e/assets-v1/50b93afd-f3b0-49a5-874d-d7a1d2bc6a89/jm-logo.jpg",
-  "r2_key": "a/v1/c8d20694-a9a0-464f-862e-5a4f06f3f2bc/50b93afd-f3b0-49a5-874d-d7a1d2bc6a89/jm-logo.jpg",
+  "url": "/__l5e/assets-v1/730e58e6-c062-4e5e-9792-f0abfbeea62e/jm-logo.jpg",
+  "r2_key": "a/v1/c8d20694-a9a0-464f-862e-5a4f06f3f2bc/730e58e6-c062-4e5e-9792-f0abfbeea62e/jm-logo.jpg",
   "original_filename": "jm-logo.jpg",
-  "size": 72825,
-  "content_type": "image/jpeg",
-  "created_at": "2026-07-07T16:40:16Z"
+  "size": 1004992,
+  "content_type": "image/png",
+  "created_at": "2026-07-07T16:49:11Z"
 }
