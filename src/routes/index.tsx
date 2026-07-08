@@ -101,7 +101,7 @@ function Hero() {
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-[color:var(--cream)]/85">
             J&amp;M Masonry is the concrete and excavation shop of Howard Curran — pouring
             foundations, driveways and slabs and running site work across Mono, Ontario and surrounding areas.
-            Own equipment. Honest quotes. Work you can build a house on — literally.
+            Own equipment. Honest quotes. Work you can stand on.&nbsp;
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
             <a
