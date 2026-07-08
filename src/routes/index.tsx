@@ -3,7 +3,7 @@ import heroAsset from "@/assets/hero-foundation.jpg.asset.json";
 import foundationAsset from "@/assets/work-foundation-barn.jpg.asset.json";
 import flatworkAsset from "@/assets/work-flatwork.jpg.asset.json";
 import underpinningAsset from "@/assets/work-underpinning.webp.asset.json";
-import howardImg from "@/assets/howard-portrait.jpg";
+
 import logoAsset from "@/assets/jm-logo.asset.json";
 
 const logoUrl = logoAsset.url;
@@ -146,43 +146,32 @@ function TrustBar() {
 
 function About() {
   return (
-    <section id="about" className="py-24 md:py-32">
-      <div className="container-prose grid gap-16 md:grid-cols-[5fr_6fr] md:items-center">
-        <div className="relative">
-          <div className="absolute -inset-3 -z-10 border border-[color:var(--brass)]/50" />
-          <img
-            src={howardImg}
-            alt="Howard Curran, master mason"
-            width={1000}
-            height={1200}
-            loading="lazy"
-            className="h-full w-full object-cover"
-          />
-        </div>
-        <div>
-          <span className="eyebrow rule-brass">A word from Howard</span>
-          <h2 className="mt-5 text-4xl md:text-5xl">
+    <section id="about" className="bg-[color:var(--cream-deep)] py-24 md:py-32">
+      <div className="container-prose mx-auto max-w-3xl text-center">
+        <span className="eyebrow rule-brass">A word from Howard</span>
+        <blockquote className="mt-6 border-l-2 border-[color:var(--brass)] pl-8 text-left">
+          <h2 className="text-3xl leading-snug md:text-4xl">
             "If it's worth building, it's worth building once."
           </h2>
-          <div className="mt-8 space-y-5 text-lg leading-relaxed text-muted-foreground">
-            <p>
-              I started laying block and pouring concrete when I was sixteen. I opened J&amp;M
-              in 1979 because I wanted to run a shop that treated every foundation and every
-              driveway like it was going in at my own house.
-            </p>
-            <p>
-              We don't cut corners on the base. We don't rush the pour. We show up when we
-              said we would, and we leave the site cleaner than we found it. My son Matt
-              learned the trade on my crew before opening his own concrete company — the
-              standards here haven't changed since day one.
-            </p>
-          </div>
-          <div className="mt-10 flex items-center gap-4">
-            <div className="h-px w-16 bg-[color:var(--brass)]" />
-            <div>
-              <div className="font-[family-name:var(--font-display)] text-lg">Howard Curran</div>
-              <div className="text-xs uppercase tracking-[0.2em] text-muted-foreground">Owner · Concrete & Excavation</div>
-            </div>
+        </blockquote>
+        <div className="mt-10 space-y-5 text-left text-lg leading-relaxed text-muted-foreground">
+          <p>
+            I started laying block and pouring concrete when I was sixteen. I opened J&amp;M
+            in 1979 because I wanted to run a shop that treated every foundation and every
+            driveway like it was going in at my own house.
+          </p>
+          <p>
+            We don't cut corners on the base. We don't rush the pour. We show up when we
+            said we would, and we leave the site cleaner than we found it. My son Matt
+            learned the trade on my crew before opening his own concrete company — the
+            standards here haven't changed since day one.
+          </p>
+        </div>
+        <div className="mt-10 inline-flex items-center gap-4">
+          <div className="h-px w-16 bg-[color:var(--brass)]" />
+          <div className="text-left">
+            <div className="font-[family-name:var(--font-display)] text-lg">Howard Curran</div>
+            <div className="text-xs uppercase tracking-[0.2em] text-muted-foreground">Owner · Concrete & Excavation</div>
           </div>
         </div>
       </div>
