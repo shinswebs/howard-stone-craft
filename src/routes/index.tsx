@@ -247,46 +247,6 @@ function Capabilities() {
   );
 }
 
-function Testimonials() {
-  const quotes = [
-    {
-      q: "Howard's crew dug and poured our foundation in a week and it came out perfectly square. Neighbors have been asking who did it ever since.",
-      n: "R. Donnelly",
-      p: "Concord, MA",
-    },
-    {
-      q: "Fair price, showed up on the day he said, left the site cleaner than he found it. The new driveway hasn't cracked in eight winters.",
-      n: "S. Whitcomb",
-      p: "Lexington, MA",
-    },
-  ];
-  return (
-    <section className="py-24 md:py-32">
-      <div className="container-prose">
-        <div className="mx-auto max-w-2xl text-center">
-          <span className="eyebrow">From our neighbors</span>
-          <h2 className="mt-4 text-4xl md:text-5xl">What people say after the dust settles.</h2>
-        </div>
-        <div className="mt-16 grid gap-10 md:grid-cols-2">
-          {quotes.map((t) => (
-            <blockquote key={t.n} className="relative border-l-2 border-[color:var(--brass)] bg-[color:var(--cream-deep)]/60 p-8">
-              <span aria-hidden className="absolute -top-4 left-6 font-[family-name:var(--font-display)] text-6xl leading-none text-[color:var(--brass)]">
-                &ldquo;
-              </span>
-              <p className="font-[family-name:var(--font-display)] text-xl leading-relaxed text-foreground">
-                {t.q}
-              </p>
-              <footer className="mt-6 text-sm">
-                <span className="font-semibold text-foreground">{t.n}</span>
-                <span className="text-muted-foreground"> · {t.p}</span>
-              </footer>
-            </blockquote>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
 
 function Contact() {
   return (
