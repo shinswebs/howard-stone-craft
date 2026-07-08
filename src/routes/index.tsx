@@ -42,7 +42,6 @@ function Index() {
       <About />
       <Services />
       <Capabilities />
-      <Testimonials />
       <Contact />
       <Footer />
     </div>
