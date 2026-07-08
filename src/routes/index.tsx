@@ -95,7 +95,7 @@ function Hero() {
           <span className="eyebrow rule-brass text-[color:var(--brass)]">
             · CONCRETE & EXCAVATION · 45+ YEARS
           </span>
-          <h1 className="mt-6 font-[family-name:var(--font-display)] text-5xl leading-[1.05] text-[color:var(--cream)] md:text-7xl">
+          <h1 className="mt-6 font-[family-name:var(--font-display)] text-5xl leading-[1.05] text-[color:var(--cream)] uppercase md:text-7xl">
             Concrete poured right — <em className="text-[color:var(--brass)] not-italic">ground up the honest way.</em>
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-[color:var(--cream)]/85">
