@@ -107,6 +107,7 @@
   --ink: oklch(0.20 0.018 55);
 
   --font-display: "Bebas Neue", ui-sans-serif, system-ui, sans-serif;
+  --font-hero: "Druk Wide", "DrukWide", "Druk Wide Web", "Bebas Neue", Impact, ui-sans-serif, system-ui, sans-serif;
   --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
 
   --shadow-elegant: 0 20px 50px -20px color-mix(in oklab, var(--brown-deep) 40%, transparent);
@@ -149,6 +150,14 @@
 }
 
 @layer base {
+  @font-face {
+    font-family: "Druk Wide";
+    src: local("Druk Wide Bold"), local("DrukWide-Bold"), local("Druk Wide"), local("DrukWide");
+    font-display: swap;
+    font-style: normal;
+    font-weight: 700 900;
+  }
+
   * {
     border-color: var(--color-border);
   }
