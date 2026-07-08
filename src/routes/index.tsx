@@ -380,7 +380,7 @@ function Footer() {
           />
           <span>Howard Curran · Concrete & Excavation</span>
         </div>
-        <div className="text-xs uppercase tracking-[0.2em]">© {new Date().getFullYear()} · Licensed &amp; Insured in MA</div>
+        <div className="text-xs uppercase tracking-[0.2em]">© {new Date().getFullYear()} · Licensed &amp; Insured in Ontario</div>
       </div>
     </footer>
   );
