@@ -5,7 +5,7 @@ import flatworkAsset from "@/assets/work-flatwork.jpg.asset.json";
 import underpinningAsset from "@/assets/work-underpinning.webp.asset.json";
 
 import logoAsset from "@/assets/jm-logo.asset.json";
-import footerSilhouette from "@/assets/footer-silhouette.webp";
+import pourSilhouette from "@/assets/pour-silhouette.webp";
 
 const logoUrl = logoAsset.url;
 const heroImg = heroAsset.url;
@@ -272,8 +272,17 @@ function Capabilities() {
 
 function Contact() {
   return (
-    <section id="contact" className="bg-[color:var(--brown-deep)] py-24 text-[color:var(--cream)] md:py-32">
-      <div className="container-prose grid gap-16 md:grid-cols-2 md:items-start">
+    <section id="contact" className="relative overflow-hidden bg-[color:var(--brown-deep)] pt-24 pb-40 text-[color:var(--cream)] md:pt-32 md:pb-64">
+      <img
+        src={pourSilhouette}
+        alt=""
+        aria-hidden="true"
+        loading="lazy"
+        width={1600}
+        height={521}
+        className="pointer-events-none absolute bottom-0 left-1/2 h-auto w-full max-w-6xl -translate-x-1/2 select-none opacity-[0.07] [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]"
+      />
+      <div className="container-prose relative grid gap-16 md:grid-cols-2 md:items-start">
         <div>
           <span className="eyebrow rule-brass text-[color:var(--brass)]">Get a free estimate</span>
           <h2 className="mt-5 text-4xl text-[color:var(--cream)] md:text-5xl">
@@ -293,7 +302,7 @@ function Contact() {
         <div className="space-y-5">
           <a
             href={PHONE_HREF}
-            className="group block border border-[color:var(--brass)]/30 bg-[color:var(--brown)]/40 p-8 transition-colors hover:border-[color:var(--brass)]"
+            className="group block border border-[color:var(--brass)]/30 bg-[color-mix(in_oklab,var(--brown)_40%,var(--brown-deep))] p-8 transition-colors hover:border-[color:var(--brass)]"
           >
             <span className="text-xs uppercase tracking-[0.2em] text-[color:var(--brass)]">Call Howard</span>
             <span className="mt-2 block font-[family-name:var(--font-display)] text-4xl text-[color:var(--cream)] transition-colors group-hover:text-[color:var(--brass)] md:text-5xl">
@@ -303,7 +312,7 @@ function Contact() {
           </a>
           <a
             href={EMAIL_HREF}
-            className="group block border border-[color:var(--brass)]/30 bg-[color:var(--brown)]/40 p-8 transition-colors hover:border-[color:var(--brass)]"
+            className="group block border border-[color:var(--brass)]/30 bg-[color-mix(in_oklab,var(--brown)_40%,var(--brown-deep))] p-8 transition-colors hover:border-[color:var(--brass)]"
           >
             <span className="text-xs uppercase tracking-[0.2em] text-[color:var(--brass)]">Email Howard</span>
             <span className="mt-2 block text-xl break-all text-[color:var(--cream)] transition-colors group-hover:text-[color:var(--brass)] md:text-2xl">
@@ -321,17 +330,8 @@ function Contact() {
 
 function Footer() {
   return (
-    <footer className="relative overflow-hidden bg-[color:var(--ink)] pt-14 pb-36 text-[color:var(--cream)]/85 md:pb-56">
-      <img
-        src={footerSilhouette}
-        alt=""
-        aria-hidden="true"
-        loading="lazy"
-        width={1600}
-        height={521}
-        className="pointer-events-none absolute bottom-0 left-1/2 h-auto w-full max-w-5xl -translate-x-1/2 select-none opacity-[0.08] [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]"
-      />
-      <div className="container-prose relative flex flex-col items-center justify-between gap-4 text-sm md:flex-row">
+    <footer className="bg-[color:var(--ink)] py-10 text-[color:var(--cream)]/70">
+      <div className="container-prose flex flex-col items-center justify-between gap-4 text-sm md:flex-row">
         <div className="flex items-center gap-3">
           <img
             src={logoUrl}
