@@ -279,8 +279,8 @@ function Contact() {
             Tell Howard what you're thinking about pouring.
           </h2>
           <p className="mt-6 max-w-md text-[color:var(--cream)]/75">
-            Estimates are free, in person, and unhurried. We serve Middlesex and Worcester
-            counties and take on a limited number of projects each season.
+            Estimates are free, in person, and unhurried. We serve Mono, Ontario
+            and surrounding areas and take on a limited number of projects each season.
           </p>
           <dl className="mt-10 text-[color:var(--cream)]/85">
             <div>

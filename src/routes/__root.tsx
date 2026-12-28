@@ -78,7 +78,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "J&M Masonry — Concrete & Excavation · Howard Curran" },
-      { name: "description", content: "Concrete and excavation contractor serving Massachusetts. Foundations, driveways, slabs, site work and excavation by Howard Curran — over 45 years of honest work." },
+      { name: "description", content: "Concrete and excavation contractor serving Mono, Ontario and surrounding areas. Foundations, driveways, slabs, site work and excavation by Howard Curran — over 45 years of honest work." },
       { name: "author", content: "J&M Masonry" },
       { property: "og:title", content: "J&M Masonry — Concrete & Excavation" },
       { property: "og:description", content: "Foundations, driveways, slabs and site excavation. Built to last, by Howard Curran." },
