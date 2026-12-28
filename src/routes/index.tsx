@@ -12,7 +12,26 @@ const foundationImg = foundationAsset.url;
 const flatworkImg = flatworkAsset.url;
 const underpinningImg = underpinningAsset.url;
 
+const PHONE_DISPLAY = "(519) 215‑0359";
+const PHONE_HREF = "tel:+15192150359";
+const EMAIL = "howard.curran@sympatico.ca";
+const EMAIL_HREF = `mailto:${EMAIL}?subject=${encodeURIComponent("Estimate request")}`;
+
+const pageTitle = "J&M Masonry — Concrete & Excavation in Mono, Ontario";
+const pageDescription =
+  "Howard Curran's J&M Masonry pours foundations, driveways and slabs and runs excavation and site work across Mono, Ontario and surrounding areas. Call or email for a free estimate.";
+
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: pageTitle },
+      { name: "description", content: pageDescription },
+      { property: "og:title", content: pageTitle },
+      { property: "og:description", content: pageDescription },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   component: Index,
 });
 
@@ -68,7 +87,7 @@ function Header() {
           <a href="#contact" className="hover:text-[color:var(--brass)]">Contact</a>
         </nav>
         <a
-          href="tel:+15192150359"
+          href={PHONE_HREF}
           className="hidden rounded-sm border border-[color:var(--brass)]/60 bg-transparent px-4 py-2 text-sm font-medium text-[color:var(--cream)] transition-colors hover:bg-[color:var(--brass)] hover:text-[color:var(--ink)] md:inline-flex"
         >
           Call for an estimate
@@ -86,23 +105,25 @@ function Hero() {
         alt="Fresh concrete pour on a residential foundation"
         width={1920}
         height={1280}
-        className="absolute inset-0 h-full w-full object-cover"
+        fetchPriority="high"
+        className="hero-zoom absolute inset-0 h-full w-full object-cover"
       />
       <div className="absolute inset-0 bg-gradient-to-b from-[color:var(--brown-deep)]/85 via-[color:var(--brown-deep)]/55 to-[color:var(--brown-deep)]/90" />
       <div className="relative z-10 container-prose flex min-h-[92vh] flex-col justify-end pb-20 pt-40">
         <div className="max-w-3xl">
-          <span className="eyebrow rule-brass text-[color:var(--brass)]">
+          <span className="hero-rise eyebrow rule-brass text-[color:var(--brass)]">
             · CONCRETE & EXCAVATION · 45+ YEARS
           </span>
           <h1 className="mt-6 font-[family-name:var(--font-hero)] text-5xl font-black leading-[1.05] text-[color:var(--cream)] uppercase md:text-7xl">
-            Concrete poured right — <em className="text-[color:var(--brass)] not-italic">ground up the honest way.</em>
+            <span className="hero-rise block [--rise-delay:0.15s]">Concrete poured right —</span>{" "}
+            <em className="hero-rise block text-[color:var(--brass)] not-italic [--rise-delay:0.35s]">ground up the honest way.</em>
           </h1>
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-[color:var(--cream)]/85">
+          <p className="hero-rise mt-6 max-w-xl text-lg leading-relaxed text-[color:var(--cream)]/85 [--rise-delay:0.6s]">
             J&amp;M Masonry is the concrete and excavation shop of Howard Curran — pouring
             foundations, driveways and slabs and running site work across Mono, Ontario and surrounding areas.
             Own equipment. Honest quotes. Work you can stand on.&nbsp;
           </p>
-          <div className="mt-10 flex flex-wrap gap-4">
+          <div className="hero-rise mt-10 flex flex-wrap gap-4 [--rise-delay:0.8s]">
             <a
               href="#contact"
               className="inline-flex items-center rounded-sm bg-[color:var(--brass)] px-6 py-3 text-sm font-semibold tracking-wide text-[color:var(--ink)] transition-colors hover:bg-[color:var(--brass-deep)]"
@@ -261,54 +282,37 @@ function Contact() {
             Estimates are free, in person, and unhurried. We serve Middlesex and Worcester
             counties and take on a limited number of projects each season.
           </p>
-          <dl className="mt-10 space-y-6 text-[color:var(--cream)]/85">
-            <div>
-              <dt className="text-xs uppercase tracking-[0.2em] text-[color:var(--brass)]">Phone</dt>
-              <dd className="mt-1 font-[family-name:var(--font-display)] text-2xl">(519) 215‑0359</dd>
-            </div>
-            <div>
-              <dt className="text-xs uppercase tracking-[0.2em] text-[color:var(--brass)]">Email</dt>
-              <dd className="mt-1 text-lg">howard.curran@sympaticoo.ca</dd>
-            </div>
+          <dl className="mt-10 text-[color:var(--cream)]/85">
             <div>
               <dt className="text-xs uppercase tracking-[0.2em] text-[color:var(--brass)]">Hours</dt>
               <dd className="mt-1 text-lg">Mon – Sun · 7:00 AM – 9:00 PM</dd>
             </div>
           </dl>
         </div>
-        <form
-          className="space-y-5 border border-[color:var(--brass)]/30 bg-[color:var(--brown)]/40 p-8 backdrop-blur"
-          onSubmit={(e) => e.preventDefault()}
-        >
-          {[
-            ["Name", "text", "Your name"],
-            ["Phone", "tel", "(555) 555-5555"],
-            ["Email", "email", "you@example.com"],
-          ].map(([label, type, ph]) => (
-            <label key={label} className="block">
-              <span className="text-xs uppercase tracking-[0.2em] text-[color:var(--brass)]">{label}</span>
-              <input
-                type={type}
-                placeholder={ph}
-                className="mt-2 w-full border-0 border-b border-[color:var(--cream)]/25 bg-transparent px-0 py-2 text-[color:var(--cream)] placeholder:text-[color:var(--cream)]/40 focus:border-[color:var(--brass)] focus:outline-none"
-              />
-            </label>
-          ))}
-          <label className="block">
-            <span className="text-xs uppercase tracking-[0.2em] text-[color:var(--brass)]">Project</span>
-            <textarea
-              rows={4}
-              placeholder="A little about what you'd like built or repaired…"
-              className="mt-2 w-full border-0 border-b border-[color:var(--cream)]/25 bg-transparent px-0 py-2 text-[color:var(--cream)] placeholder:text-[color:var(--cream)]/40 focus:border-[color:var(--brass)] focus:outline-none"
-            />
-          </label>
-          <button
-            type="submit"
-            className="mt-4 w-full rounded-sm bg-[color:var(--brass)] px-6 py-3 text-sm font-semibold tracking-wide text-[color:var(--ink)] transition-colors hover:bg-[color:var(--brass-deep)]"
+        <div className="space-y-5">
+          <a
+            href={PHONE_HREF}
+            className="group block border border-[color:var(--brass)]/30 bg-[color:var(--brown)]/40 p-8 transition-colors hover:border-[color:var(--brass)]"
           >
-            Send to Howard
-          </button>
-        </form>
+            <span className="text-xs uppercase tracking-[0.2em] text-[color:var(--brass)]">Call Howard</span>
+            <span className="mt-2 block font-[family-name:var(--font-display)] text-4xl text-[color:var(--cream)] transition-colors group-hover:text-[color:var(--brass)] md:text-5xl">
+              {PHONE_DISPLAY}
+            </span>
+            <span className="mt-2 block text-sm text-[color:var(--cream)]/65">The fastest way to book an estimate.</span>
+          </a>
+          <a
+            href={EMAIL_HREF}
+            className="group block border border-[color:var(--brass)]/30 bg-[color:var(--brown)]/40 p-8 transition-colors hover:border-[color:var(--brass)]"
+          >
+            <span className="text-xs uppercase tracking-[0.2em] text-[color:var(--brass)]">Email Howard</span>
+            <span className="mt-2 block text-xl break-all text-[color:var(--cream)] transition-colors group-hover:text-[color:var(--brass)] md:text-2xl">
+              {EMAIL}
+            </span>
+            <span className="mt-2 block text-sm text-[color:var(--cream)]/65">
+              Send a few lines about the job, and photos if you have them.
+            </span>
+          </a>
+        </div>
       </div>
     </section>
   );
