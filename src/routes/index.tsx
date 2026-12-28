@@ -272,7 +272,7 @@ function Capabilities() {
 
 function Contact() {
   return (
-    <section id="contact" className="relative overflow-hidden bg-[color:var(--brown-deep)] pt-24 pb-[28vw] text-[color:var(--cream)] md:pt-32 md:pb-[24vw]">
+    <section id="contact" className="relative overflow-hidden bg-[color:var(--brown-deep)] py-24 text-[color:var(--cream)] md:py-32">
       <img
         src={pourSilhouette}
         alt=""
