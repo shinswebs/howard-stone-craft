@@ -77,7 +77,7 @@ function Header() {
             alt="J&M Masonry — Concreting & Excavation"
             width={220}
             height={132}
-            className="h-16 w-auto brightness-0 invert"
+            className="h-24 w-auto brightness-0 invert md:h-32"
           />
         </a>
         <nav className="hidden items-center gap-8 text-sm font-medium text-[color:var(--cream)]/85 md:flex">
