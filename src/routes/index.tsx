@@ -1,17 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
-import heroAsset from "@/assets/hero-foundation.jpg.asset.json";
-import foundationAsset from "@/assets/work-foundation-barn.jpg.asset.json";
-import flatworkAsset from "@/assets/work-flatwork.jpg.asset.json";
-import underpinningAsset from "@/assets/work-underpinning.webp.asset.json";
-
-import logoAsset from "@/assets/jm-logo.asset.json";
+import heroImg from "@/assets/hero-foundation.webp";
+import foundationImg from "@/assets/work-foundation-barn.webp";
+import flatworkImg from "@/assets/work-flatwork.webp";
+import underpinningImg from "@/assets/work-underpinning.webp";
+import logoUrl from "@/assets/jm-logo.webp";
 import pourSilhouette from "@/assets/pour-silhouette.webp";
-
-const logoUrl = logoAsset.url;
-const heroImg = heroAsset.url;
-const foundationImg = foundationAsset.url;
-const flatworkImg = flatworkAsset.url;
-const underpinningImg = underpinningAsset.url;
 
 const PHONE_DISPLAY = "(519) 215‑0359";
 const PHONE_HREF = "tel:+15192150359";

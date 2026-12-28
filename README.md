@@ -22,3 +22,15 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+
+## Hosting on GitHub Pages
+
+`.github/workflows/deploy-pages.yml` builds the site as static files and publishes it to GitHub Pages on every push to `main`.
+
+One-time setup on GitHub:
+
+1. Make the repository public (Settings → General → Danger Zone → Change visibility). Free GitHub accounts can only use Pages on public repositories.
+2. Settings → Pages → Build and deployment → Source: **GitHub Actions**.
+3. Open the Actions tab and run **Deploy to GitHub Pages** (or push any change to `main`).
+
+The workflow builds with `GITHUB_PAGES=true` and `BASE_PATH` set to the repository path, which makes `vite.config.ts` render the page to static HTML. Without those variables the build is the normal Lovable one.
