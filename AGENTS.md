@@ -11,3 +11,4 @@
 
 ## Hosting
 - The site is also deployed to GitHub Pages as static files (`.github/workflows/deploy-pages.yml`, build flags in `vite.config.ts`). Why: the owner hosts it there for free. Keep it static-hostable: no server functions or server routes, images as files in `src/assets` (not `.asset.json` CDN pointers, whose URLs only resolve on Lovable hosting), and build root-relative URLs from `import.meta.env.BASE_URL`.
+- Outside Lovable's own build environment the static build is written to `.output/public`, not `dist/client`; the deploy workflow publishes whichever of the two contains `index.html`. Why: the build config picks the output folder from sandbox detection, so a hard-coded `dist/client` path fails on GitHub.
