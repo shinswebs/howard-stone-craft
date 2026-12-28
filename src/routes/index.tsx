@@ -272,7 +272,7 @@ function Capabilities() {
 
 function Contact() {
   return (
-    <section id="contact" className="relative overflow-hidden bg-[color:var(--brown-deep)] pt-24 pb-40 text-[color:var(--cream)] md:pt-32 md:pb-64">
+    <section id="contact" className="relative overflow-hidden bg-[color:var(--brown-deep)] pt-24 pb-[28vw] text-[color:var(--cream)] md:pt-32 md:pb-[24vw]">
       <img
         src={pourSilhouette}
         alt=""
@@ -280,7 +280,7 @@ function Contact() {
         loading="lazy"
         width={1600}
         height={521}
-        className="pointer-events-none absolute bottom-0 left-1/2 h-auto w-full max-w-6xl -translate-x-1/2 select-none opacity-[0.07] [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]"
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-auto w-full select-none opacity-[0.07] [mask-image:linear-gradient(to_top,black_65%,transparent)]"
       />
       <div className="container-prose relative grid gap-16 md:grid-cols-2 md:items-start">
         <div>
