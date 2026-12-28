@@ -6,8 +6,8 @@ import underpinningImg from "@/assets/work-underpinning.webp";
 import logoUrl from "@/assets/jm-logo.webp";
 import pourSilhouette from "@/assets/pour-silhouette.webp";
 
-const PHONE_DISPLAY = "(519) 215‑0359";
-const PHONE_HREF = "tel:+15192150359";
+const PHONE_DISPLAY = "(519) 942‑0171";
+const PHONE_HREF = "tel:+15199420171";
 const EMAIL = "howard.curran@sympatico.ca";
 const EMAIL_HREF = `mailto:${EMAIL}?subject=${encodeURIComponent("Estimate request")}`;
 
