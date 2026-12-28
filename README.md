@@ -43,5 +43,5 @@ The workflow builds with `GITHUB_PAGES=true` and `BASE_PATH` set to the reposito
    - **CNAME** record for `www` → `shinswebs.github.io`
    - Leave the existing **MX** and **SPF** records alone — those are what keep your email working.
 3. Back in **Settings → Pages**, tick **Enforce HTTPS** once the certificate is ready (a few minutes after the records take effect).
-4. Re-run **Deploy to GitHub Pages** in the Actions tab. With a custom domain set, `configure-pages` reports an empty base path, so the build serves from `/` instead of `/howard-stone-craft/`.
+4. Re-run **Deploy to GitHub Pages** in the Actions tab (or push any change). The `public/CNAME` file is what tells the build to serve from `/` instead of `/howard-stone-craft/`.
 
