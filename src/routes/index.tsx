@@ -5,6 +5,7 @@ import flatworkAsset from "@/assets/work-flatwork.jpg.asset.json";
 import underpinningAsset from "@/assets/work-underpinning.webp.asset.json";
 
 import logoAsset from "@/assets/jm-logo.asset.json";
+import footerSilhouette from "@/assets/footer-silhouette.webp";
 
 const logoUrl = logoAsset.url;
 const heroImg = heroAsset.url;
@@ -320,8 +321,17 @@ function Contact() {
 
 function Footer() {
   return (
-    <footer className="bg-[color:var(--ink)] py-10 text-[color:var(--cream)]/70">
-      <div className="container-prose flex flex-col items-center justify-between gap-4 text-sm md:flex-row">
+    <footer className="relative overflow-hidden bg-[color:var(--ink)] pt-14 pb-36 text-[color:var(--cream)]/85 md:pb-56">
+      <img
+        src={footerSilhouette}
+        alt=""
+        aria-hidden="true"
+        loading="lazy"
+        width={1600}
+        height={521}
+        className="pointer-events-none absolute bottom-0 left-1/2 h-auto w-full max-w-5xl -translate-x-1/2 select-none opacity-[0.08] [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]"
+      />
+      <div className="container-prose relative flex flex-col items-center justify-between gap-4 text-sm md:flex-row">
         <div className="flex items-center gap-3">
           <img
             src={logoUrl}
